@@ -1,0 +1,22 @@
+/* Custom chart container styling */
+.chart-container {
+  position: relative;
+  height: 400px;
+  margin-bottom: 2rem;
+}
+
+/* Input styling for income and expense fields */
+.income-input,
+.expense-input {
+  max-width: 150px;
+}
+
+/* Tab content padding */
+.tab-pane {
+  padding: 2rem 0;
+}
+
+/* Table row hover effect */
+.table tbody tr:hover {
+  background-color: rgba(0, 0, 0, 0.02);
+}
